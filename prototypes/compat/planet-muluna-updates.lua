@@ -18,6 +18,12 @@ if mods["planet-muluna"] then
     end
 
     data.raw["assembling-machine"]["crusher-2"].localised_name = {"entity-name.space-crusher-n", "2"}
+    if data.raw["item"]["crusher-2"] then
+      data.raw["item"]["crusher-2"].localised_name = {"entity-name.space-crusher-n", "2"}
+    end
+    if data.raw["recipe"]["crusher-2"] then
+      data.raw["recipe"]["crusher-2"].localised_name = {"entity-name.space-crusher-n", "2"}
+    end
   end
 
   if data.raw["technology"]["crusher"] then
